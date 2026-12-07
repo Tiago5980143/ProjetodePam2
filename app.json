@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Exercícios useState",
+    "slug": "app-usestate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
